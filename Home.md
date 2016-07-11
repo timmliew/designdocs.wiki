@@ -35,6 +35,7 @@ There is a sushi stack that separates the screen and the cat is positioned at th
 ### Technical
 
 #### Scenes
+* GameScene.sks
 * GameScene.swift
 
 #### Controls/Input
@@ -56,11 +57,9 @@ GameViewController.swift
 [The overall milestones of first playable build, core gameplay, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
 
 #### Week 1
-_planing your game_
 * Setting up the game scene and start with the mechanics of the game
 
 #### Week 2
-_finishing a playable build_
 * Finishing the game
 
 #### Week 3
