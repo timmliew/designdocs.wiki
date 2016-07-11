@@ -45,7 +45,7 @@ GameViewController.swift
 * Classes
   * Character.swift
   * SushiPiece.swift
-
+  * AppDelegate.swift
 * SKS
   * AnimationActions.sks
 
