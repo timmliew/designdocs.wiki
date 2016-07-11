@@ -18,7 +18,7 @@
 ---
 
 ### Game Design
-**Sushi Neko**
+Sushi Neko
 #### Objective
 The goal of this game is to keep punching a sushi in a stack without getting hit by the chopsticks with wasabi on it.
 
