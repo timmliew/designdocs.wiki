@@ -20,7 +20,7 @@
 ### Game Design
 Sushi Neko
 #### Objective
-The goal of this game is to keep punching a sushi in a stack without getting hit by the chopsticks with wasabi on it.
+The goal of this game is to keep punching a sushi in a stack without getting hit by the chopsticks with wasabi on the sushi as it falls.
 
 #### Gameplay Mechanics
 This game is a real time based, single player game. The time will keep decreasing when the game starts. As you punch a sushi, your time will increase and another sushi will fall down in the stack. 
